@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách Thực đơn - Flex Wrap</title>
+    <style>
+        /* CSS nền tảng */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f8f9; /* Màu nền xám nhạt */
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        /* Tiêu đề khu vực */
+        .section-title {
+            text-align: center;
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        /* KHỐI CHỨA TỔNG (Container) */
+        .menu-container {
+            display: flex; /* Khởi tạo môi trường Flexbox */
+            flex-wrap: wrap; /* Cho phép các phần tử tự động rớt xuống dòng khi hết chỗ */
+            justify-content: center; /* Căn giữa và chia đều các thẻ trên dòng */
+            gap: 20px; /* Khoảng cách giữa các thẻ (trên/dưới/trái/phải) */
+            max-width: 1200px; /* Giới hạn chiều rộng tối đa */
+            margin: 0 auto; /* Căn giữa container ra giữa trang */
+        }
+
+        /* Tùy chỉnh từng Thẻ Món Ăn (Flex Item) */
+        .food-card {
+            background-color: #ffffff;
+            border-radius: 10px; /* Bo góc thẻ */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Đổ bóng nhẹ */
+            width: 200px; /* Kích thước cố định của mỗi thẻ */
+            overflow: hidden; /* Cắt phần ảnh bị dư ở các góc bo */
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        /* Tùy chỉnh Ảnh món ăn */
+        .food-img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover; /* Đảm bảo ảnh phủ kín khung mà không bị méo */
+        }
+
+        /* Khu vực chứa thông tin (Tên và Giá) */
+        .food-info {
+            padding: 15px 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px; /* Khoảng cách giữa tên và giá */
+        }
+
+        /* Tùy chỉnh Tên món ăn */
+        .food-name {
+            font-size: 14px;
+            font-weight: bold;
+            color: #333;
+            margin: 0;
+        }
+
+        /* Tùy chỉnh Giá tiền */
+        .food-price {
+            font-size: 13px;
+            color: #d9381e; /* Màu đỏ đô */
+            font-weight: bold;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="section-title">Thực Đơn Của Chúng Tôi</div>
+
+    <div class="menu-container">
+        
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=300&q=80" alt="Salad Rau Củ Tươi" class="food-img">
+            <div class="food-info">
+                <p class="food-name">Salad Rau Củ Tươi</p>
+                <p class="food-price">45.000 VNĐ</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=300&q=80" alt="Cơm Gạo Lứt Bò" class="food-img">
+            <div class="food-info">
+                <p class="food-name">Cơm Gạo Lứt Bò Dưỡng</p>
+                <p class="food-price">75.000 VNĐ</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1513104890d38-7c0f4fff45f1?auto=format&fit=crop&w=300&q=80" alt="Pizza Hải Sản" class="food-img">
+            <div class="food-info">
+                <p class="food-name">Pizza Hải Sản Phô Mai</p>
+                <p class="food-price">120.000 VNĐ</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=300&q=80" alt="Hamburger" class="food-img">
+            <div class="food-info">
+                <p class="food-name">Hamburger Bò Úc</p>
+                <p class="food-price">85.000 VNĐ</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=300&q=80" alt="Sườn Nướng BBQ" class="food-img">
+            <div class="food-info">
+                <p class="food-name">Sườn Nướng BBQ</p>
+                <p class="food-price">150.000 VNĐ</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

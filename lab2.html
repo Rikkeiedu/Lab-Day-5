@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Flexbox</title>
+    <style>
+        /* CSS cho toàn bộ trang để căn giữa thẻ Profile vào giữa màn hình */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center; /* Căn giữa theo chiều ngang */
+            align-items: center; /* Căn giữa theo chiều dọc */
+            min-height: 100vh; /* Chiều cao bằng 100% màn hình hiển thị */
+            background-color: #f7f8f9; /* Màu nền xám nhạt cho trang */
+            font-family: Arial, sans-serif;
+        }
+
+        /* KHỐI GIỚI THIỆU (Container) */
+        .profile-card {
+            display: flex; /* Khởi tạo Flexbox */
+            flex-direction: column; /* Đổi trục chính thành cột (từ trên xuống dưới) */
+            align-items: center; /* Căn giữa các phần tử theo chiều ngang của cột */
+            
+            background-color: #ffffff; /* Nền trắng cho thẻ */
+            padding: 40px 60px; /* Khoảng cách từ nội dung ra viền thẻ */
+            border-radius: 10px; /* Bo góc nhẹ */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Đổ bóng nhẹ để khối nổi bật */
+            gap: 15px; /* Khoảng cách giữa các phần tử (ảnh, tên, châm ngôn) */
+        }
+
+        /* Tùy chỉnh Ảnh đại diện tròn */
+        .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%; /* Tạo hình tròn */
+            object-fit: cover;
+            background-color: #ffd100; /* Màu nền giả lập nếu ảnh lỗi hoặc dạng icon trong suốt */
+        }
+
+        /* Tùy chỉnh Tên */
+        .name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333333;
+            margin: 0; /* Xóa margin mặc định */
+        }
+
+        /* Tùy chỉnh Câu châm ngôn */
+        .quote {
+            font-size: 14px;
+            font-style: italic; /* Chữ in nghiêng */
+            color: #888888; /* Màu xám nhạt */
+            margin: 0; /* Xóa margin mặc định */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix&backgroundColor=ffd100" alt="Ảnh đại diện" class="avatar">
+        
+        <p class="name">Nguyễn Văn A</p>
+        <p class="quote">"Thái độ quyết định trình độ"</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh Điều Hướng Portfolio</title>
+    <style>
+        /* Xóa margin mặc định của trình duyệt để thanh nav sát lề */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* KHỐI CHỨA TỔNG (Container) */
+        .navbar {
+            display: flex; /* Khởi tạo môi trường Flexbox */
+            justify-content: space-between; /* Đẩy logo và menu ra hai phía (Main Axis) */
+            align-items: center; /* Căn giữa các phần tử theo chiều dọc (Cross Axis) */
+            
+            background-color: #2b3a4a; /* Màu nền giống trong ảnh */
+            padding: 15px 40px; /* Tạo khoảng cách bên trong */
+            color: white; /* Màu chữ */
+        }
+
+        /* Tùy chỉnh Logo */
+        .logo {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Danh sách liên kết */
+        .nav-links {
+            display: flex; /* Dùng flex để các thẻ li nằm ngang */
+            gap: 25px; /* Tạo khoảng cách giữa các chữ */
+            list-style: none; /* Xóa dấu chấm tròn mặc định của thẻ ul */
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Tùy chỉnh các thẻ a (đường link) */
+        .nav-links a {
+            color: #d1d5db; /* Màu chữ hơi xám nhẹ */
+            text-decoration: none; /* Xóa gạch chân */
+            font-size: 14px;
+        }
+
+        .nav-links a:hover {
+            color: white; /* Hiệu ứng sáng chữ lên khi di chuột vào */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">MyPortfolio</div>
+        
+        <ul class="nav-links">
+            <li><a href="#">Giới thiệu</a></li>
+            <li><a href="#">Kỹ năng</a></li>
+            <li><a href="#">Dự án</a></li>
+            <li><a href="#">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+</body>
+</html>

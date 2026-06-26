@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Grow - Dịch Vụ</title>
+    <style>
+        /* Tùy chỉnh body để căn giữa khối giao diện mô phỏng */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Khối nền bọc ngoài (mô phỏng phần nền xám nhạt trong ảnh) */
+        .wrapper {
+            background-color: #f8f9fa;
+            width: 100%;
+            max-width: 800px;
+            padding: 40px;
+            border-radius: 8px;
+        }
+
+        /* Tiêu đề */
+        .section-title {
+            text-align: center;
+            font-size: 18px;
+            color: #333;
+            margin-top: 0;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        /* KHỐI CHỨA TỔNG (Container) */
+        .services-container {
+            display: flex; /* Khởi tạo Flexbox */
+            gap: 15px; /* Tạo khoảng cách giữa các thẻ dịch vụ */
+        }
+
+        /* Tùy chỉnh từng thẻ dịch vụ (Flex Item) */
+        .service-card {
+            flex-grow: 1; /* Lệnh cốt lõi: Yêu cầu phần tử tự động giãn ra chiếm hết không gian trống */
+            flex-basis: 0; /* Mẹo: Đặt basis về 0 để các thẻ chia không gian đều nhau tuyệt đối bất kể độ dài chữ */
+            
+            background-color: #007bff; /* Màu nền xanh dương */
+            color: white; /* Chữ màu trắng */
+            padding: 25px 10px; /* Khoảng cách trên dưới, trái phải bên trong thẻ */
+            text-align: center; /* Căn giữa chữ */
+            border-radius: 6px; /* Bo góc thẻ */
+            font-size: 14px;
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Đổ bóng nhẹ */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <h2 class="section-title">Dịch Vụ Của Chúng Tôi</h2>
+        
+        <div class="services-container">
+            <div class="service-card">Web Design</div>
+            <div class="service-card">SEO</div>
+            <div class="service-card">Content</div>
+        </div>
+    </div>
+
+</body>
+</html>
